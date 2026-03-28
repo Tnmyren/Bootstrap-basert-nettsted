@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- link bootstap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<!-- Links ccs sheet -->
+    <link rel="stylesheet" href="css.css">
+
+    <!-- Link Google Fonts -->
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <title>Hello, world!</title>
+  </head>
+  <body>
+
+<nav class="navbar navbar-expand-md navbar-light bg-light justify-content-end">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Legger til en navn bar med link til NRK, VG og rbnett, alle er markert svart og ligger på høyre siden, og slås sammen når den når 768px -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="https://www.nrk.no/" target="_blank">NRK</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="https://www.vg.no/" target="_blank">Vg</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="https://www.rbnett.no/" target="_blank">RBnett</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<h1>Min nettside</h1>
+
+<body>
+  <div class="container-fluid bg-1 text-center" class="space">
+    <h3>Hvem er jeg?</h3>
+    <!-- Add rounded-circle class -->
+    <img src="bilde av meg.png" alt="bilde av Meg" class="rounded-circle" style="width: 200px; height: 200px; object-fit: cover;">
+    <h3>Jeg er Thomas </h3>
+  </div>
+</body>
+
+
+<div class="container">
+  <div class="row">
+    
+    <div class="col-12 col-sm-6 col-lg-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="bilde av meg.png" alt="Bilde av Meg">
+        <div class="card-body">
+          <h4 class="card-title">Thomas Myren</h4>
+          <p class="card-text">Student Ved Uia</p>
+          <a href="https://www.linkedin.com/in/thomas-n-myren-074309383/" class="btn btn-primary">Se LinkedIn profil</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="rose.jpg" alt="Bilde av en Rose">
+        <div class="card-body">
+          <h4 class="card-title">Rose</h4>
+          <p class="card-text">Dette er en Rose</p>
+          <a href="https://snl.no/rose" class="btn btn-primary">Les mer on rosen</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="lilje.jpg" alt="Bilde av en Lilje">
+        <div class="card-body">
+          <h4 class="card-title">Lilje</h4>
+          <p class="card-text">Dette er en Lilje</p>
+          <a href="https://snl.no/liljefamilien" class="btn btn-primary">Les mer om liljen</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="fiolett.jpg" alt="Bilde av en Fiolett">
+        <div class="card-body">
+          <h4 class="card-title">Fiolett</h4>
+          <p class="card-text">Bilde av en Fiolett</p>
+          <a href="https://snl.no/fiolett" class="btn btn-primary">Les mer om Fioletten</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Fiks dette!!!! 
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="..." class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="..." class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="..." class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>-->
+
+<p class="test">Dette er en tekst som tar i bruk fonten Roboto fra Google Fonts</p>
+
+
+<footer class="bg-light text-center text-lg-start">
+  <div class="container p-4">
+    <p class="text-center mb-0">© 2026 Thomas Myren. All rights reserved.</p>
+  </div>
+</footer>
+
+  </body>
+</html>

@@ -1,0 +1,22 @@
+
+
+h1 {
+   margin-left: 20px;
+}
+
+
+.bg-1 {
+    background-color: #1abc9c; /* Green */
+    color: #ffffff;
+  }
+
+
+/* endre Font på classen test til Roboto fra google fonts */
+  .test {
+  font-family: 'Montserrat';
+  }
+
+
+  .space {
+    margin-top: 20px;
+  }
